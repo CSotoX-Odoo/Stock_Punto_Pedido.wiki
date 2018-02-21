@@ -2,7 +2,7 @@ Este plus-in agrega una nueva funcionalidad a la aplicación de Inventario (Stoc
 
 La instalación base de Odoo posee una tarea programada que se ejecuta una vez al día, esta lee las Reglas de Abastecimiento y compara los Stock, en caso de encontrar Stock a Mano por debajo del Stock Mínimo registra una Actividad (Alerta) para el usuario, notificando los productos que poseen Stock Bajo.
 
-Por lo tanto, el usuario encargado de realizar las Solicitudes de Abastecimiento, no se puede hacer un seguimiento en tiempo real o al momento oportuno de los productos que poseen Stock Bajo.
+Por lo tanto, el usuario encargado de realizar las Solicitudes de Abastecimiento, no puede hacer un seguimiento en tiempo real o al momento oportuno de los productos que poseen Stock Bajo.
 
 Por esta razón, este plus-in agrega una vista al menú Informe de la Aplicación de Inventario, que permite visualizar en el momento deseado los productos que poseen un Stock Bajo, o sea, productos donde el Stock a Mano es menor o igual que el Stock Mínimo requerido.
 
